@@ -1,0 +1,2 @@
+- https://github.com/braveMind/CoinExchange
+  - spring cloud example: a CoinExchange
